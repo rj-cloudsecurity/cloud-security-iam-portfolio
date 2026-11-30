@@ -109,19 +109,19 @@ In this write-up my own accounts are shown as `<my.user.account>` (my working ac
 
 **Why is a permanent Global Administrator a risk, and what does "eligible" change?**
 
-The role can change almost everything: create accounts, give roles to other accounts and read or take data. If someone gets into such an account from outside, they can do all of that immediately and at any time. With an eligible role the account has no rights until the administrator activates it, with MFA, a reason and approval, for a limited time. An attacker who steals the account then still has to pass those steps, and every activation is logged.
+   - The role can change almost everything: create accounts, give roles to other accounts and read or take data. If someone gets into such an account from outside, they can do all of that immediately and at any time. With an eligible role the account has no rights until the administrator activates it, with MFA, a reason and approval, for a limited time. An attacker who steals the account then still has to pass those steps, and every activation is logged.
 
 **Why do emergency accounts remain permanent, and how do you protect them?**
 
-They exist for the situation where normal administrators cannot sign in, for example after a mistake in a Conditional Access policy, a lost MFA method or a forgotten password. They must always work, so they cannot depend on approval or on other accounts. They are protected by being cloud-only, not used for daily work, having strong and safely stored credentials, being excluded from policies that could lock them out, and being monitored so that any use is noticed.
+   - They exist for the situation where normal administrators cannot sign in, for example after a mistake in a Conditional Access policy, a lost MFA method or a forgotten password. They must always work, so they cannot depend on approval or on other accounts. They are protected by being cloud-only, not used for daily work, having strong and safely stored credentials, being excluded from policies that could lock them out, and being monitored so that any use is noticed.
 
 **Which activation settings did you choose and why? What is the downside of making them stricter?**
 
-MFA, a justification, 8 hours and approval by one person (see Choices). Stricter settings, such as a shorter duration or more approvers, make the role safer but slower and more annoying to use, so administrators look for ways around them.
+   - MFA, a justification, 8 hours and approval by one person (see Choices). Stricter settings, such as a shorter duration or more approvers, make the role safer but slower and more annoying to use, so administrators look for ways around them.
 
 **How would you explain to an administrator who is annoyed by the extra steps why this is needed?**
 
-We work with least privilege: nobody has more rights than needed, for longer than needed. The less often a Global Administrator role is active, the less there is for an attacker to take. The extra steps take a minute, an incident in a tenant takes much longer.
+   - We work with least privilege: nobody has more rights than needed, for longer than needed. The less often a Global Administrator role is active, the less there is for an attacker to take. The extra steps take a minute, an incident in a tenant takes much longer.
 
 **What would the auditor still ask about after this?**
 
@@ -129,19 +129,19 @@ We work with least privilege: nobody has more rights than needed, for longer tha
 In my test tenant the credentials are in my browser password manager. In a real company I would write them on paper and store them safely with management, separate from each other. I have not tested a sign-in with the emergency accounts yet. A real tenant would test them on a fixed schedule.
 
 **Who approves when the only approver is absent?**
-In my tenant nobody, because I am the only approver. In a real company a senior manager would be a second approver.
+   - In my tenant nobody, because I am the only approver. In a real company a senior manager would be a second approver.
 
 **Can someone still create a permanent active assignment through PIM, or does the setting block it?**
-It is still possible. "Allow permanent active assignment" is Yes in the role settings. A stricter setup would switch it off.
+   - It is still possible. "Allow permanent active assignment" is Yes in the role settings. A stricter setup would switch it off.
 
 **Are there other routes to privileged access, such as groups with roles, apps with high permissions or guests with roles?**
-The export of active assignments shows only users and one Microsoft service principal: no groups and no guests with roles. I did not check apps with high application permissions in this scenario.
+   - The export of active assignments shows only users and one Microsoft service principal: no groups and no guests with roles. I did not check apps with high application permissions in this scenario.
 
 **Is the access review actually executed, and are its results acted on?**
-The review is scheduled monthly and I am the reviewer. It was created today, so no review has run yet. Automatic apply is off, so if I do nothing, nothing changes.
+   - The review is scheduled monthly and I am the reviewer. It was created today, so no review has run yet. Automatic apply is off, so if I do nothing, nothing changes.
 
 **How do you make sure that a person who changes department loses the role, so that it does not stay for years again?**
-In this scenario nobody does this. In a real company the role would be given through a group that follows the department, combined with a Lifecycle Workflow for movers and the recurring access review.
+   - In this scenario nobody does this. In a real company the role would be given through a group that follows the department, combined with a Lifecycle Workflow for movers and the recurring access review.
 
 ## Retrospective
 
