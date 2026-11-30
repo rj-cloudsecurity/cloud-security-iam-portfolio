@@ -1,174 +1,96 @@
 # Cloud Security & IAM Portfolio
-A personal study repository documenting my learning journey toward a career in
-Identity & Access Management (IAM) and Cloud Security. This repository combines
-theory, hands-on labs and exam preparation across multiple Microsoft
-certifications.
+
+Hi, I'm Robert-Jan. I'm working towards a career as an **Identity & Access Management (IAM) Specialist / Cloud Security Engineer**. This repository shows what I have learned, and more importantly what I have built and tested myself in Microsoft Entra ID.
+
+**Microsoft certifications in 2026:** AZ-900, SC-900, AZ-104 and SC-300 (Identity and Access Administrator Associate).
+**Next:** SC-200, and growing my hands-on portfolio in my own test tenant. I'm looking for my first IAM / cloud security role.
 
 ---
-
-## Goal
-Become an IAM Specialist / Cloud Security Engineer.
 
 ## Start here
-- [Sandbox](/00-sandbox/README.md) — what I built and tested myself in Microsoft Entra ID
-- [SC-300 Hands-on Review](/04-sc300/exam-prep/sc300-hands-on-review.md) — where each setting lives in the portal, and what I tried myself
+- [Sandbox](/00-sandbox/README.md): what I built and tested myself in my own Microsoft Entra ID tenant
+- [Scenarios](/00-sandbox/02-scenarios/) *(in progress)*: realistic IAM work situations that I work through from start to finish. Seven are planned, for example no standing Global Administrators with PIM, a Conditional Access baseline and a joiner-mover-leaver process.
+- [SC-300 Hands-on Review](/04-sc300/exam-prep/sc300-hands-on-review.md): where each setting lives in the portal, and what I tried myself
 
 ---
 
-## Repository Structure
-```bash
-Current:
-cloud-security-iam-portfolio/
-├── 00-sandbox/
-│   ├── 01-oceanic-airlines/
-│   └── 02-scenarios/
-├── 01-az900/
-│   ├── exam-prep/
-│   ├── labs/
-│   └── notes/
-├── 02-sc900/
-│   ├── exam-prep/
-│   └── notes/
-├── 03-az104/
-│   ├── exam-prep/
-│   ├── labs/
-│   └── notes/
-└── 04-sc300/
-    ├── exam-prep/
-    ├── labs/
-    └── notes/
-
-Planned:
-└── 05-sc200/
-    ├── exam-prep/
-    ├── labs/
-    └── notes/
-```
-
----
-
-## Certifications & Progress
+## Certifications
 | # | Certification | Status | Date |
 |---|--------------|--------|------|
 | 01 | AZ-900 – Azure Fundamentals | ✅ Passed | March 12, 2026 |
 | 02 | SC-900 – Security, Compliance & Identity Fundamentals | ✅ Passed | April 8, 2026 |
 | 03 | AZ-104 – Azure Administrator Associate | ✅ Passed | June 29, 2026 |
 | 04 | SC-300 – Identity and Access Administrator Associate | ✅ Passed | November 20, 2026 |
-| 05 | SC-200 – Microsoft Security Operations Analyst | 📅 Planned | — |
+| 05 | SC-200 – Microsoft Security Operations Analyst | 📅 Next | — |
 
 ---
 
-## Roadmap
+## What I have practised hands-on (Microsoft Entra ID)
+All of this was done in my own test tenant, a fictional company called Oceanic Airlines. Each exercise is a numbered entry in the [sandbox](/00-sandbox/01-oceanic-airlines/).
 
-**Phase 1 — Fundamentals**
-- AZ-900 – Azure Fundamentals ✅
-- SC-900 – Security, Compliance & Identity Fundamentals ✅
+| Area | Examples |
+|------|----------|
+| Users, groups & licences | Bulk create users, bulk invite guests, dynamic groups, group-based licensing, restore deleted users |
+| Administrative control | Administrative units, scoped password reset, custom security attributes, role-based tests (Helpdesk and User Administrator) |
+| Authentication | SSPR methods, blocking legacy authentication, MFA for guests, sign-in risk policy |
+| Conditional Access | Policies with device filters, terms of use, and Global Secure Access security profiles |
+| Applications | App registrations, client secrets, multitenant and daemon apps, Graph application permissions, gallery apps with SSO, self-service access, My Apps collections |
+| Identity governance | Access packages, access reviews, lifecycle of external users |
+| Monitoring | Audit logs, sign-in success rate of an app |
+| Global Secure Access | Activation, web content filtering, security profiles |
 
-**Phase 2 — Associate**
-- AZ-104 – Azure Administrator Associate ✅
-- SC-300 – Identity and Access Administrator Associate ✅
-
-**Phase 3 — Next Steps**
-- SC-200 – Microsoft Security Operations Analyst
-- AZ-500 – Azure Security Engineer Associate
-- MS-500 – Microsoft 365 Security Administrator
+Where something was not possible in my tenant (for example Azure resource roles in PIM without a subscription), it is written down as a limitation. I only describe what actually worked.
 
 ---
 
-## Notes, Labs & Exam Prep
+## Repository structure
+```bash
+cloud-security-iam-portfolio/
+├── 00-sandbox/       # my own tenant: exercises and scenarios
+├── 01-az900/         # notes, labs, exam prep
+├── 02-sc900/         # notes, exam prep
+├── 03-az104/         # notes, 27 labs, exam prep
+├── 04-sc300/         # notes, labs, exam prep
+└── 05-sc200/         # planned
+```
+
+---
+
+## Contents
 
 ### 00 — Sandbox
-My own hands-on environment in Microsoft Entra ID. See the [explanation](/00-sandbox/README.md).
-- [Oceanic Airlines](/00-sandbox/01-oceanic-airlines/) — practice in my test tenant while studying for the SC-300, from Microsoft Learn and practice exams
-- [Scenarios](/00-sandbox/02-scenarios/) — realistic work situations to prepare for jobs and applications
-
----
+- [Sandbox explanation](/00-sandbox/README.md)
+- [Oceanic Airlines](/00-sandbox/01-oceanic-airlines/): numbered exercises in my test tenant, from Microsoft Learn and practice questions
+- [Scenarios](/00-sandbox/02-scenarios/): realistic work situations for an IAM role (in progress, none completed yet)
 
 ### 01 — AZ-900: Azure Fundamentals
-**Notes**
-- [Learn Notes](/01-az900/notes/az900-learn-notes.md) — Full module notes from Microsoft Learn
-
-**Exam Prep**
-- [Exam Preparation](/01-az900/exam-prep/az900-exam-prep.md) — Progress, scores and study approach
-
-**Labs** — completed three times: Azure Portal, Azure CLI and PowerShell
-- [Lab 1 — Create an Azure Resource](/01-az900/labs/1-create-azure-resource.md)
-- [Lab 2 — Create a Virtual Machine and Configure Network Access](/01-az900/labs/2-create-an-azure-virtual-machine-and-configure-network-access.md)
-- [Lab 3 — Create a Storage Blob](/01-az900/labs/3-create-a-storage-blob.md)
-- [Lab 4 — Estimate Workload Costs using the Pricing Calculator](/01-az900/labs/4-estimate-workload-costs-by-using-the-pricing-calculator.md)
-- [Lab 5 — Configure a Resource Lock](/01-az900/labs/5-configure-a-resource-lock.md)
-
----
+- [Learn Notes](/01-az900/notes/az900-learn-notes.md)
+- [Exam Preparation](/01-az900/exam-prep/az900-exam-prep.md)
+- [Labs](/01-az900/labs/): 5 labs, each done in the Azure Portal, Azure CLI and PowerShell
 
 ### 02 — SC-900: Security, Compliance, and Identity Fundamentals
-**Notes**
-- [Learn Notes](/02-sc900/notes/sc900-learn-notes.md) — Full module notes from Microsoft Learn
-- [Identity & Security Clusters](/02-sc900/notes/sc900-identity-security-clusters.md) — Microsoft security products grouped by function
-- [Abbreviations](/02-sc900/notes/sc900-abbreviations.md) — Quick reference for all SC-900 abbreviations
-
-**Exam Prep**
-- [Exam Preparation](/02-sc900/exam-prep/sc900-exam-prep.md) — Progress, scores and study approach
-- [Exam Strategy](/02-sc900/exam-prep/sc900-exam-strategy.md) — Quick reference for domains, products and comparisons for exam day
-- [Exam Last Push](/02-sc900/exam-prep/sc900-last-push.md) — Final study reference covering recurring weak areas, product distinctions, exam-style traps and wording pitfalls. Written just before the exam.
-
-**Labs**
-- No hands-on labs — SC-900 is theory only.
-
----
+- [Learn Notes](/02-sc900/notes/sc900-learn-notes.md), [Identity & Security Clusters](/02-sc900/notes/sc900-identity-security-clusters.md), [Abbreviations](/02-sc900/notes/sc900-abbreviations.md)
+- [Exam Preparation](/02-sc900/exam-prep/sc900-exam-prep.md), [Exam Strategy](/02-sc900/exam-prep/sc900-exam-strategy.md), [Exam Last Push](/02-sc900/exam-prep/sc900-last-push.md)
 
 ### 03 — AZ-104: Azure Administrator Associate
-**Notes**
-- [LP1 Prerequisites](/03-az104/notes/lp1-prerequisites.md) — Complete
-- [LP2 Identities & Governance](/03-az104/notes/lp2-identities-governance.md) — Complete
-- [LP3 Storage](/03-az104/notes/lp3-storage.md) — Complete
-- [LP4 Compute](/03-az104/notes/lp4-compute.md) — Complete
-- [LP5 Networking](/03-az104/notes/lp5-networking.md) — Complete
-- [LP6 Monitor & Backup](/03-az104/notes/lp6-monitor-backup.md) — Complete
-
-**Exam Prep**
-- [Exam Preparation](/03-az104/exam-prep/az104-exam-prep.md) — Progress, scores and study approach
-- [Quick Reference](/03-az104/exam-prep/az104-quick-reference.md) — Key facts, comparisons and exam keywords
-
-
-**Labs** — 27 hands-on labs completed via Microsoft Learn  
-- [View all 27 labs](/03-az104/labs/)
-
----
+- Notes: [LP1 Prerequisites](/03-az104/notes/lp1-prerequisites.md), [LP2 Identities & Governance](/03-az104/notes/lp2-identities-governance.md), [LP3 Storage](/03-az104/notes/lp3-storage.md), [LP4 Compute](/03-az104/notes/lp4-compute.md), [LP5 Networking](/03-az104/notes/lp5-networking.md), [LP6 Monitor & Backup](/03-az104/notes/lp6-monitor-backup.md)
+- [Exam Preparation](/03-az104/exam-prep/az104-exam-prep.md), [Quick Reference](/03-az104/exam-prep/az104-quick-reference.md)
+- [27 hands-on labs](/03-az104/labs/) completed via Microsoft Learn
 
 ### 04 — SC-300: Identity and Access Administrator Associate
-**Notes**
-- [LP1 Explore identity in Microsoft Entra ID](/04-sc300/notes/lp1-explore-identity-in-microsoft-entra-id.md)
-- [LP2 Implement an identity management solution using Microsoft Entra ID](/04-sc300/notes/lp2-implement-an-identity-management-solution-using-microsoft-entra-id.md)
-- [LP3 Implement an authentication and access management solution](/04-sc300/notes/lp3-implement-an-authentication-and-access-management-solution.md)
-- [LP4 Implement access management for apps](/04-sc300/notes/lp4-implement-access-management-for-apps.md)
-- [LP5 Plan and implement an identity governance strategy](/04-sc300/notes/lp5-plan-and-implement-and-identity-governance-strategy.md)
-- [Key Concepts](/04-sc300/notes/z-key-concepts.md)
-
-**Exam Prep**
-- [Exam Preparation](/04-sc300/exam-prep/sc300-exam-prep.md) — Progress, scores and study approach
-- [Hands-on Review](/04-sc300/exam-prep/sc300-hands-on-review.md) — Portal walkthroughs showing where and how each setting is configured
-- [Quick Reference](/04-sc300/exam-prep/sc300-quick-reference.md) — Key facts, comparisons and exam keywords
-
-**Labs** 
-- [View labs](/04-sc300/labs/)
-  
----
+- Notes: [LP1 Identity in Entra ID](/04-sc300/notes/lp1-explore-identity-in-microsoft-entra-id.md), [LP2 Identity management](/04-sc300/notes/lp2-implement-an-identity-management-solution-using-microsoft-entra-id.md), [LP3 Authentication and access management](/04-sc300/notes/lp3-implement-an-authentication-and-access-management-solution.md), [LP4 Access management for apps](/04-sc300/notes/lp4-implement-access-management-for-apps.md), [LP5 Identity governance](/04-sc300/notes/lp5-plan-and-implement-and-identity-governance-strategy.md), [Key Concepts](/04-sc300/notes/z-key-concepts.md)
+- [Exam Preparation](/04-sc300/exam-prep/sc300-exam-prep.md), [Hands-on Review](/04-sc300/exam-prep/sc300-hands-on-review.md), [Quick Reference](/04-sc300/exam-prep/sc300-quick-reference.md)
+- [Labs](/04-sc300/labs/)
 
 ### 05 — SC-200: Microsoft Security Operations Analyst
-*Coming soon*
+*Planned*
 
 ---
 
-## Technologies Used
-- Azure Portal
-- Azure CLI
-- PowerShell
-- Microsoft Entra ID
-- Microsoft Learn
-- Markdown
-- GitHub
+## Technologies
+Microsoft Entra ID · Conditional Access · Azure Portal · Azure CLI · PowerShell · Microsoft Learn · Markdown · GitHub
 
 ---
 
 ## Status
-AZ-900, SC-900 & AZ-104 certified. SC-300 in progress. Repository updated regularly.
+AZ-900, SC-900, AZ-104 and SC-300 certified. Building more hands-on scenarios in my test tenant, then SC-200. Repository updated regularly.
