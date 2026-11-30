@@ -1,8 +1,8 @@
 # S01 — No standing Global Administrators (PIM)
 
-   **Type:** Audit
-   **Status:** In progress
-   **Tenant:** Oceanic Airlines (my own test tenant)
+ -  **Type:** Audit
+ -  **Status:** In progress
+ -  **Tenant:** Oceanic Airlines (my own test tenant)
 
 ---
 
