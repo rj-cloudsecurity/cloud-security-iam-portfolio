@@ -1,7 +1,7 @@
 # S01 — No standing Global Administrators (PIM)
 
 - **Type:** Audit
-- **Status:** In progress
+- **Status:** Done
 - **Tenant:** Oceanic Airlines (my own test tenant)
 
 ---
@@ -29,7 +29,7 @@ Make sure that nobody has the Global Administrator role permanently, except for 
 6. Create a recurring **access review** of privileged role assignments, so that unused rights are removed on a regular basis.
 7. **Prove it works:** activate the role as an eligible administrator, document the approval and the audit log entry, and show that the person has no access after the activation period.
 
-**Out of scope:** PIM for Azure resource roles (my tenant has no Azure subscription attached), custom roles.
+**Out of scope:** PIM for Azure resource roles (this needs an Azure subscription, which my tenant does not have; the Entra Suite licence does not include one), and custom Entra roles (this scenario only covers built-in roles).
 
 **Deliverable:** a short note for the IT manager and the auditor that describes the situation before and after, and what was done for each requirement above.
 
@@ -125,12 +125,40 @@ We work with least privilege: nobody has more rights than needed, for longer tha
 
 **What would the auditor still ask about after this?**
 
-- How are the emergency accounts stored and tested, and who has access to their credentials?
-- Who approves when the only approver is absent?
-- Can someone still create a permanent active assignment through PIM, or does the setting block it?
-- Are there other routes to privileged access, such as groups with roles, apps with high permissions or guests with roles?
-- Is the access review actually executed, and are its results acted on?
-- How do you make sure that a person who changes department loses the role, so that it does not stay for years again?
+**How are the emergency accounts stored and tested, and who has access to their credentials?**
+In my test tenant the credentials are in my browser password manager. In a real company I would write them on paper and store them safely with management, separate from each other. I have not tested a sign-in with the emergency accounts yet. A real tenant would test them on a fixed schedule.
+
+**Who approves when the only approver is absent?**
+In my tenant nobody, because I am the only approver. In a real company a senior manager would be a second approver.
+
+**Can someone still create a permanent active assignment through PIM, or does the setting block it?**
+It is still possible. "Allow permanent active assignment" is Yes in the role settings. A stricter setup would switch it off.
+
+**Are there other routes to privileged access, such as groups with roles, apps with high permissions or guests with roles?**
+The export of active assignments shows only users and one Microsoft service principal: no groups and no guests with roles. I did not check apps with high application permissions in this scenario.
+
+**Is the access review actually executed, and are its results acted on?**
+The review is scheduled monthly and I am the reviewer. It was created today, so no review has run yet. Automatic apply is off, so if I do nothing, nothing changes.
+
+**How do you make sure that a person who changes department loses the role, so that it does not stay for years again?**
+In this scenario nobody does this. In a real company the role would be given through a group that follows the department, combined with a Lifecycle Workflow for movers and the recurring access review.
 
 ## Retrospective
-*To be completed after the open points are done: what went well, what did not, what I would do differently.*
+
+**What went well**
+- The whole PIM flow worked from start to finish: an eligible assignment, an activation with a reason, the approval by a second account, the audit log entry and an end time after 8 hours.
+- The export of active assignments gave a clear overview. It also showed roles I had not thought about, like Application Administrator for the user who changed departments, and attribute roles that were left over from earlier exercises.
+- Role settings are per role, so I could keep the settings of the Global Administrator and Privileged Role Administrator roles the same and check them against each other.
+
+**What was harder or surprising**
+- I first set the approval only on Privileged Role Administrator. The Global Administrator role had its own settings with approval switched off, so I only noticed it when I compared the role settings pages.
+- Privileged Role Administrator is almost as powerful as Global Administrator, because it can give out any role. I made it eligible as well, even though the assignment only names Global Administrator.
+- The access review includes the emergency accounts and my own working account, and I cannot leave individual accounts out. That is why I chose "no change" when nobody responds and switched automatic apply off, so that nobody can be locked out by accident.
+- Without an Azure subscription I could not monitor sign-ins of the emergency accounts.
+
+**What I would do differently in a real company**
+- Use at least two approvers, so that an absent approver does not block an activation.
+- Make my own working account eligible too, instead of a permanent exception.
+- Switch off "Allow permanent active assignment", so that nobody can create a new permanent assignment through PIM.
+- Store the emergency account credentials on paper with management, protect the accounts with strong authentication, test them on a schedule and monitor every sign-in.
+- Give privileged roles through a group that follows the department, combine it with a Lifecycle Workflow for movers, and let the access review remove roles that are no longer needed.
