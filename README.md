@@ -3,13 +3,14 @@
 Hi, I'm Robert-Jan. I'm working towards a career as an **Identity & Access Management (IAM) Specialist / Cloud Security Engineer**. This repository shows what I have learned, and more importantly what I have built and tested myself in Microsoft Entra ID.
 
 **Microsoft certifications in 2026:** AZ-900, SC-900, AZ-104 and SC-300 (Identity and Access Administrator Associate).
+
 **Next:** SC-200, and growing my hands-on portfolio in my own test tenant. I'm looking for my first IAM / cloud security role.
 
 ---
 
 ## Start here
 - [Sandbox](/00-sandbox/README.md): what I built and tested myself in my own Microsoft Entra ID tenant
-- [Scenarios](/00-sandbox/02-scenarios/) *(in progress)*: realistic IAM work situations that I work through from start to finish. Seven are planned, for example no standing Global Administrators with PIM, a Conditional Access baseline and a joiner-mover-leaver process.
+- [Scenarios](/00-sandbox/02-scenarios/): realistic IAM work situations that I work through from start to finish. First completed: [S01 No standing Global Administrators (PIM)](/00-sandbox/02-scenarios/s01-no-standing-global-administrators.md). Six more are planned, for example a Conditional Access baseline and a joiner-mover-leaver process.
 - [SC-300 Hands-on Review](/04-sc300/exam-prep/sc300-hands-on-review.md): where each setting lives in the portal, and what I tried myself
 
 ---
@@ -32,6 +33,7 @@ All of this was done in my own test tenant, a fictional company called Oceanic A
 |------|----------|
 | Users, groups & licences | Bulk create users, bulk invite guests, dynamic groups, group-based licensing, restore deleted users |
 | Administrative control | Administrative units, scoped password reset, custom security attributes, role-based tests (Helpdesk and User Administrator) |
+| Privileged access | Eligible role assignments in PIM, activation with MFA and approval, emergency access accounts, access review of privileged roles ([scenario S01](/00-sandbox/02-scenarios/s01-no-standing-global-administrators.md)) |
 | Authentication | SSPR methods, blocking legacy authentication, MFA for guests, sign-in risk policy |
 | Conditional Access | Policies with device filters, terms of use, and Global Secure Access security profiles |
 | Applications | App registrations, client secrets, multitenant and daemon apps, Graph application permissions, gallery apps with SSO, self-service access, My Apps collections |
@@ -61,7 +63,7 @@ cloud-security-iam-portfolio/
 ### 00 — Sandbox
 - [Sandbox explanation](/00-sandbox/README.md)
 - [Oceanic Airlines](/00-sandbox/01-oceanic-airlines/): numbered exercises in my test tenant, from Microsoft Learn and practice questions
-- [Scenarios](/00-sandbox/02-scenarios/): realistic work situations for an IAM role (in progress, none completed yet)
+- [Scenarios](/00-sandbox/02-scenarios/): realistic work situations for an IAM role (1 of 7 completed)
 
 ### 01 — AZ-900: Azure Fundamentals
 - [Learn Notes](/01-az900/notes/az900-learn-notes.md)
@@ -87,10 +89,15 @@ cloud-security-iam-portfolio/
 
 ---
 
-## Technologies
-Microsoft Entra ID · Conditional Access · Azure Portal · Azure CLI · PowerShell · Microsoft Learn · Markdown · GitHub
+## Technologies and tools
+- **Microsoft identity and security:** Microsoft Entra ID · Conditional Access · Privileged Identity Management (PIM) · Access reviews · Entitlement management · Global Secure Access
+- **Azure and scripting:** Azure Portal · Azure CLI · PowerShell
+- **Learning and documentation:** Microsoft Learn · Markdown · GitHub
+
+## How I use AI
+I use an AI assistant (Claude) as a study and work tool: to draft realistic scenario assignments, to quiz me on practice questions and to check my write-ups for mistakes. I carry out every exercise myself in my own test tenant, and I only write down what actually worked.
 
 ---
 
 ## Status
-AZ-900, SC-900, AZ-104 and SC-300 certified. Building more hands-on scenarios in my test tenant, then SC-200. Repository updated regularly.
+AZ-900, SC-900, AZ-104 and SC-300 certified. Scenario S01 completed. Building more hands-on scenarios in my test tenant, then SC-200. Repository updated regularly.
