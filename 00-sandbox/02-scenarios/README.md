@@ -32,7 +32,7 @@ This is separate from the [SC-300 exercises](/00-sandbox/01-oceanic-airlines/). 
 | # | Scenario | Type | Status |
 |---|----------|------|--------|
 | S01 | [No standing Global Administrators (PIM)](/00-sandbox/02-scenarios/s01-no-standing-global-administrators.md) | Audit | ✅ Done |
-| S02 | Conditional Access baseline | Request | Planned |
+| S02 | Conditional Access baseline | Request | In progress |
 | S03 | Finding inactive users with a script | Automation | Planned |
 | S04 | Joiner, mover, leaver | Automation | Planned |
 | S05 | Contractors: temporary access | Request | Planned |
