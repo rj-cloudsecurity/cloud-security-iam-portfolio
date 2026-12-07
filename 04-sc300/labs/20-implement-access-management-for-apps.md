@@ -16,7 +16,7 @@ Een enterprise app (GitHub Enterprise Cloud) toevoegen aan de tenant en een user
    - Getting Started > Assign users and groups (of Manage > Users and groups)
    - + Add user/group
    - Groups niet beschikbaar voor assignment: melding dat dit de licentie/plan level vereist, alleen individuele users mogelijk
-   - Eigen account (Robert-Jan Paulides) geselecteerd als User, Assign
+   - Eigen account geselecteerd als User, Assign
    - Bevestigd zichtbaar in de lijst met role "msiam_access" (default role, geen custom app roles gedefinieerd)
 
 ## Resultaat
