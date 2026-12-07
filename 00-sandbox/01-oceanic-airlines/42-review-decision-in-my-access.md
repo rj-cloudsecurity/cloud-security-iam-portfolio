@@ -19,7 +19,7 @@ Als reviewer een beslissing nemen over de toegang van Benjamin Linus tot Island 
 
 ## Resultaat
 - Bij Benjamin stond de aanbeveling **Deny** met de reden **Inactive user**
-- De kolom Decision toonde **Denied**, Reviewed by **Paulides**
+- De kolom Decision toonde **Denied**,
 - Benjamin bleef nog lid van de group zolang de review liep, tot de review werd afgerond en het resultaat werd toegepast (zie entry 43)
 
 ## Wat dit aantoont
