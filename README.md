@@ -22,7 +22,6 @@ Now: working through practical scenarios in my own test tenant and expanding thi
 | 02 | SC-900 – Security, Compliance & Identity Fundamentals | ✅ Passed | April 8, 2026 |
 | 03 | AZ-104 – Azure Administrator Associate | ✅ Passed | June 29, 2026 |
 | 04 | SC-300 – Identity and Access Administrator Associate | ✅ Passed | November 20, 2026 |
-| 05 | SC-200 – Microsoft Security Operations Analyst | 📅 Next | — |
 
 ---
 
@@ -53,7 +52,6 @@ cloud-security-iam-portfolio/
 ├── 02-sc900/         # notes, exam prep
 ├── 03-az104/         # notes, 27 labs, exam prep
 ├── 04-sc300/         # notes, labs, exam prep
-└── 05-sc200/         # planned
 ```
 
 ---
@@ -83,9 +81,6 @@ cloud-security-iam-portfolio/
 - Notes: [LP1 Identity in Entra ID](/04-sc300/notes/lp1-explore-identity-in-microsoft-entra-id.md), [LP2 Identity management](/04-sc300/notes/lp2-implement-an-identity-management-solution-using-microsoft-entra-id.md), [LP3 Authentication and access management](/04-sc300/notes/lp3-implement-an-authentication-and-access-management-solution.md), [LP4 Access management for apps](/04-sc300/notes/lp4-implement-access-management-for-apps.md), [LP5 Identity governance](/04-sc300/notes/lp5-plan-and-implement-and-identity-governance-strategy.md), [Key Concepts](/04-sc300/notes/z-key-concepts.md)
 - [Exam Preparation](/04-sc300/exam-prep/sc300-exam-prep.md), [Hands-on Review](/04-sc300/exam-prep/sc300-hands-on-review.md), [Quick Reference](/04-sc300/exam-prep/sc300-quick-reference.md)
 - [Labs](/04-sc300/labs/)
-
-### 05 — SC-200: Microsoft Security Operations Analyst
-*Planned*
 
 ---
 
