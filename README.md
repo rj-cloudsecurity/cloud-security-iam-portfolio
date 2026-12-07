@@ -4,7 +4,7 @@ Hi, I'm Robert-Jan. I'm working towards a career as an **Identity & Access Manag
 
 **Microsoft certifications in 2026:** AZ-900, SC-900, AZ-104 and SC-300 (Identity and Access Administrator Associate).
 
-**Next:** SC-200, and growing my hands-on portfolio in my own test tenant. I'm looking for my first IAM / cloud security role.
+Now: working through practical scenarios in my own test tenant and expanding this portfolio. I'm looking for my first IAM / cloud security role.
 
 ---
 
