@@ -4,7 +4,7 @@ Hi, I'm Robert-Jan. I'm working towards a career as an **Identity & Access Manag
 
 **Microsoft certifications in 2026:** AZ-900, SC-900, AZ-104 and SC-300 (Identity and Access Administrator Associate).
 
-Now: working through practical scenarios in my own test tenant and expanding this portfolio. I'm looking for my first IAM / cloud security role.
+Now: working through practical scenarios in my own test tenant and expanding this portfolio. I'm looking for my first role in IAM or Microsoft 365 / Azure administration.
 
 ---
 
@@ -95,4 +95,4 @@ I use an AI assistant (Claude) as a study and work tool: to draft realistic scen
 ---
 
 ## Status
-AZ-900, SC-900, AZ-104 and SC-300 certified. Scenario S01 completed. Building more hands-on scenarios in my test tenant, then SC-200. Repository updated regularly.
+AZ-900, SC-900, AZ-104 and SC-300 certified. Scenario S01 completed. Building more hands-on scenarios in my test tenant, then SailPoint Identity Security Leader. Repository updated regularly.
