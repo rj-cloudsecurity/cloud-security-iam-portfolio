@@ -67,7 +67,7 @@ All of this was done in my own test tenant, a fictional company called Oceanic A
 | Monitoring | Audit logs, sign-in success rate of an app |
 | Global Secure Access | Activation, web content filtering, security profiles |
 
-Where something was not possible in my tenant (for example Azure resource roles in PIM without a subscription), it is written down as a limitation. I only describe what actually worked.
+Where something was not possible in my tenant (for example Azure resource roles in PIM without a subscription), it is written down as a limitation. I only describe what actually worked. What I did not test is listed under Limitations in the scenarios. Honesty is a security control too.
 
 ---
 
@@ -116,11 +116,8 @@ cloud-security-iam-portfolio/
 - **Azure and scripting:** Azure Portal · Azure CLI · PowerShell
 - **Learning and documentation:** Microsoft Learn · Markdown · GitHub
 
-How I use AI
-
+## How I use AI
 I use an AI assistant (Claude) as a study and work tool: to draft realistic scenario assignments, to quiz me on practice questions and to check my write-ups for mistakes. I carry out every exercise myself in my own test tenant, and I only write down what actually worked.
-
-What I did not test is listed under Limitations in the scenarios. Honesty is a security control too.
 
 ---
 
