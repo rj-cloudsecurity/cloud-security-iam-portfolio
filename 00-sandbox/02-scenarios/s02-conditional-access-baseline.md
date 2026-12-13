@@ -1,7 +1,7 @@
 # S02 — Conditional Access baseline
 
 - **Type:** Request
-- **Status:** Done 
+- **Status:** Done (with limitations, see below)
 - **Tenant:** Oceanic Airlines (my own test tenant)
 
 ---
@@ -59,7 +59,7 @@ I started with an inventory of the six existing policies. They had inconsistent 
 
 **Naming convention:** `CA## - Action - Subject - Audience`. `CA01`–`CA06` are the baseline. `CA10` and higher are policies from earlier exercises that are not part of the baseline.
 
-**Lockout protection:** I created the security group `CA-Exclusion-Emergency-Access` with the two emergency access accounts and my own two working accounts, and excluded it from the policies that could lock me out. Because the exclusion group does not protect against mistakes in the policies themselves, I kept a second browser session signed in as administrator while changing policies.
+**Lockout protection:** I created the security group `CA-Exclusion-Emergency-Access` with the two emergency access accounts and my own working account, and excluded it from the policies that could lock me out. Keeping my own working account in this group would not be acceptable in a production tenant, because it removes MFA and the other protections for that account. I did it only because this is a small test tenant and it makes the exercise easier to carry out. Because the exclusion group does not protect against mistakes in the policies themselves, I kept a second browser session signed in as administrator while changing policies.
 
 **Rollout:** new policies started in report-only mode. I checked them with the What If tool. CA03 was then switched on for a pilot group of test users, checked in the sign-in logs, and then widened to all users. CA02 and CA05 went from report-only to On after What If testing, without a separate pilot step.
 
@@ -131,7 +131,7 @@ MFA only protects sign-ins that are actually subject to it. Several routes can b
 Report-only evaluates the policy and logs what would have happened, without enforcing it. That shows the impact before anyone is affected. Before switching on I check that: the right users and apps are in scope (What If and the Report-only tab); the emergency and own accounts are excluded and show "Not applied"; no legitimate sign-in would be blocked; and I have a second administrator session open to roll back.
 
 **Why exclude the emergency accounts, and what is the risk?**
-They exist to get back into the tenant when the normal route is down, for example when MFA, a Conditional Access policy or the identity provider has a problem. If these accounts depended on the same policies, a mistake could lock out everyone. The risk of excluding them is that they become high-value targets without MFA. I would reduce that risk with long, unique passwords stored offline, phishing-resistant authentication where possible, and an alert on every sign-in. In this test tenant I only excluded them.
+They exist to get back into the tenant when the normal route is down, for example when MFA, a Conditional Access policy or the identity provider has a problem. If these accounts depended on the same policies, a mistake could lock out everyone. The risk of excluding them is that they become high-value targets without MFA. I would reduce that risk with long, unique passwords stored offline, phishing-resistant authentication where possible, and an alert on every sign-in. In this test tenant the emergency accounts are excluded from the MFA policies and have no MFA at all. I did this on purpose: I have no FIDO2 security key, and a test emergency account without MFA is easier to use if I lock myself out. In a production tenant I would not do this. I would give each emergency account a phishing-resistant method such as a FIDO2 security key, store the keys and passwords separately and offline, and alert on every sign-in.
 
 **What can go wrong with a policy for all users and all apps?**
 It can lock out everyone, including administrators, if the policy has an error or no exclusions. It can break service accounts, apps and non-interactive flows that cannot do MFA. It can also hit users who have not yet registered an MFA method. Prevention: an exclusion group, report-only first, What If tests, a pilot group, a second administrator session open, and emergency accounts.
@@ -158,7 +158,7 @@ All matching policies are evaluated together and their requirements are combined
 **What was tested:** CA02 and CA03 were verified with real sign-ins and the sign-in logs. For CA01, CA04, CA05 and CA06 the blocking or MFA behaviour was verified with the What If tool only.
 
 ## Limitations
-- **No VPN available.** The country block (CA05) was only tested with the What If tool (Belgium and the Netherlands) and with a sign-in from the Netherlands. I did not test a real sign-in from another country, so I could not show a blocked sign-in in the logs for that policy.
+- **CA05 cannot be tested for real without a VPN.** I have no VPN, so I could not sign in from outside the Netherlands. I therefore chose the What If tool for the blocking behaviour of CA05 (Belgium blocked, Netherlands not). I also signed in from the Netherlands to confirm that normal users are not affected, but I could not show a blocked sign-in in the logs for this policy.
 - **Blocking and MFA behaviour of CA01, CA04, CA05 and CA06 shown with What If only.** No real sign-in triggered these policies (legacy client, guest account, risky sign-in or sign-in from abroad). The sign-in logs of normal users show them as "Not applied", which is the expected result for those users, but it does not prove that the policies act when they should.
 - **What If does not work for guests with the "Users" identity type.** Guests have to be simulated with the guest identity type, which does not evaluate group membership.
 - **CA06 needs Entra ID P2** (my Entra Suite trial). It stops working when the trial ends.
