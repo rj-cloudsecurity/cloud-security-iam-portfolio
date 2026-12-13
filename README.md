@@ -26,7 +26,7 @@ Now: working through practical scenarios in my own test tenant, and learning Sai
 ---
 
 ## What I can demonstrate
-All of this was done in my own test tenant, a fictional company called Oceanic Airlines, unless stated otherwise. Each exercise is a numbered entry in the [sandbox](/00-sandbox/01-oceanic-airlines/).
+All of this was done in my own test tenant, a fictional company called Oceanic Airlines, unless stated otherwise. Each exercise is a numbered entry in the [sandbox](/00-sandbox/).
 
 | Area | What I did |
 |------|------------|
