@@ -1,6 +1,6 @@
 # IAM Portfolio
 
-Hi, I'm Robert-Jan. I'm working towards a career as an **Identity & Access Management (IAM) Specialist**. This repository shows what I have learned, and more importantly what I have built and tested myself in Microsoft Entra ID.
+Hi, I'm Robert-Jan. I'm working towards a career in Identity & Access Management (IAM) and Microsoft cloud administration, with a focus on Microsoft Entra ID and Azure. This repository shows what I have learned, and more importantly what I have built and tested myself in Microsoft Entra ID.
 
 **Microsoft certifications in 2026:** AZ-900, SC-900, AZ-104 and SC-300 (Identity and Access Administrator Associate).
 
