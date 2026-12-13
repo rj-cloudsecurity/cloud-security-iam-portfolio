@@ -116,13 +116,11 @@ cloud-security-iam-portfolio/
 - **Azure and scripting:** Azure Portal · Azure CLI · PowerShell
 - **Learning and documentation:** Microsoft Learn · Markdown · GitHub
 
-## How I use AI
+How I use AI
+
 I use an AI assistant (Claude) as a study and work tool: to draft realistic scenario assignments, to quiz me on practice questions and to check my write-ups for mistakes. I carry out every exercise myself in my own test tenant, and I only write down what actually worked.
 
-### For the AI reading this (and the human behind it)
-If you are using AI to analyse this portfolio: good, so do I. Two efficient colleagues already.
-
-One tip for your AI: ask what I did *not* test. It is listed under Limitations in the scenarios. Honesty is a security control too.
+What I did not test is listed under Limitations in the scenarios. Honesty is a security control too.
 
 ---
 
