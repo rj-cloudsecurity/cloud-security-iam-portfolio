@@ -4,41 +4,14 @@ Hi, I'm Robert-Jan. I'm working towards a career in Identity & Access Management
 
 **Microsoft certifications in 2026:** AZ-900, SC-900, AZ-104 and SC-300 (Identity and Access Administrator Associate).
 
-Now: working through practical scenarios in my own test tenant and expanding this portfolio. I'm looking for my first role in IAM or Microsoft 365 / Azure administration.
+Now: working through practical scenarios in my own test tenant, and learning SailPoint Identity Security next. I'm looking for my first role in IAM or Microsoft 365 / Azure administration.
 
 ---
 
 ## Start here
 - [Sandbox](/00-sandbox/README.md): what I built and tested myself in my own Microsoft Entra ID tenant
-- [Scenarios](/00-sandbox/02-scenarios/): realistic IAM and Microsoft administration work situations that I work through from start to finish. First completed: [S01 No standing Global Administrators (PIM)](/00-sandbox/02-scenarios/s01-no-standing-global-administrators.md) and [S02 Conditional Access baseline](/00-sandbox/02-scenarios/s02-conditional-access-baseline.md). Nine more are planned, for example a joiner-mover-leaver process and a Windows domain connected to Entra ID.
+- [Scenarios](/00-sandbox/02-scenarios/): realistic work situations that I work through from start to finish. Completed: [S01 No standing Global Administrators (PIM)](/00-sandbox/02-scenarios/s01-no-standing-global-administrators.md) and [S02 Conditional Access baseline](/00-sandbox/02-scenarios/s02-conditional-access-baseline.md). Nine more are planned, for example a joiner-mover-leaver process and a Windows domain connected to Entra ID.
 - [SC-300 Hands-on Review](/04-sc300/exam-prep/sc300-hands-on-review.md): where each setting lives in the portal, and what I tried myself
-
----
-
-## What I can demonstrate
-Through labs and scenarios in my own test tenant I have hands-on experience with:
-
-- Creating and managing users, groups, licences and access, including dynamic groups and administrative units
-- Privileged access with PIM: eligible roles, activation with MFA and approval, access reviews ([S01](/00-sandbox/02-scenarios/s01-no-standing-global-administrators.md))
-- Designing, rolling out and testing Conditional Access policies with report-only mode, the What If tool and sign-in logs ([S02](/00-sandbox/02-scenarios/s02-conditional-access-baseline.md))
-- Finding out why a policy does or does not apply, for example an eligible versus an active role assignment
-- Registering and securing applications: app registrations, SSO, Graph permissions
-- Managing Azure resources such as virtual machines, storage, networking and backup, in guided labs
-- Using Azure CLI and PowerShell for basic administrative tasks, in guided labs
-- Documenting changes, test results, limitations and lessons learned
-
-My experience comes from my own lab environment and guided exercises, not from production environments.
-
----
-
-## Guided labs, own exercises and scenarios
-So it is clear how much of this I worked out myself:
-
-| Type | What it is | Examples |
-|------|------------|----------|
-| Guided labs | Step-by-step labs from the Microsoft Learn modules | [AZ-900: 5 labs](/01-az900/labs/), [AZ-104: 27 labs](/03-az104/labs/), [SC-300 labs](/04-sc300/labs/) |
-| Own exercises | Numbered exercises based on Microsoft Learn modules and topics from practice exams, with assignments drafted with AI. I carry them out myself in my own test tenant | [Oceanic Airlines sandbox](/00-sandbox/01-oceanic-airlines/) |
-| Practical scenarios | Realistic work situations that I work out from start to finish, with results and limitations | [S01 PIM](/00-sandbox/02-scenarios/s01-no-standing-global-administrators.md), [S02 Conditional Access](/00-sandbox/02-scenarios/s02-conditional-access-baseline.md) |
 
 ---
 
@@ -52,34 +25,33 @@ So it is clear how much of this I worked out myself:
 
 ---
 
-## What I have practised hands-on (Microsoft Entra ID)
-All of this was done in my own test tenant, a fictional company called Oceanic Airlines. Each exercise is a numbered entry in the [sandbox](/00-sandbox/01-oceanic-airlines/).
+## What I can demonstrate
+All of this was done in my own test tenant, a fictional company called Oceanic Airlines, unless stated otherwise. Each exercise is a numbered entry in the [sandbox](/00-sandbox/01-oceanic-airlines/).
 
-| Area | Examples |
-|------|----------|
+| Area | What I did |
+|------|------------|
 | Users, groups & licences | Bulk create users, bulk invite guests, dynamic groups, group-based licensing, restore deleted users |
 | Administrative control | Administrative units, scoped password reset, custom security attributes, role-based tests (Helpdesk and User Administrator) |
-| Privileged access | Eligible role assignments in PIM, activation with MFA and approval, emergency access accounts, access review of privileged roles ([scenario S01](/00-sandbox/02-scenarios/s01-no-standing-global-administrators.md)) |
+| Privileged access | Eligible role assignments in PIM, activation with MFA and approval, emergency access accounts, access review of privileged roles ([S01](/00-sandbox/02-scenarios/s01-no-standing-global-administrators.md)) |
+| Conditional Access | Baseline of six policies (legacy authentication, MFA for administrators, all users and guests, country block, sign-in risk) with report-only rollout and What If ([S02](/00-sandbox/02-scenarios/s02-conditional-access-baseline.md)), policies with device filters, terms of use |
 | Authentication | SSPR methods, blocking legacy authentication, MFA for guests, sign-in risk policy |
-| Conditional Access | Baseline of six policies (legacy authentication, MFA for administrators, all users and guests, country block, sign-in risk) with report-only rollout and What If ([scenario S02](/00-sandbox/02-scenarios/s02-conditional-access-baseline.md)), policies with device filters, terms of use, and Global Secure Access security profiles |
 | Applications | App registrations, client secrets, multitenant and daemon apps, Graph application permissions, gallery apps with SSO, self-service access, My Apps collections |
 | Identity governance | Access packages, access reviews, lifecycle of external users |
-| Monitoring | Audit logs, sign-in success rate of an app |
 | Global Secure Access | Activation, web content filtering, security profiles |
+| Monitoring and troubleshooting | Audit logs, sign-in logs, sign-in success rate of an app; finding out why a policy does or does not apply (for example an eligible versus an active role assignment) |
+| Azure (guided labs) | Virtual machines, storage, networking and backup; Azure CLI and PowerShell for basic administrative tasks |
+| Documentation | Changes, test results, limitations and lessons learned |
 
-Where something was not possible in my tenant (for example Azure resource roles in PIM without a subscription), it is written down as a limitation. I only describe what actually worked. What I did not test is listed under Limitations in the scenarios. Honesty is a security control too.
+**My experience comes from my own lab environment and guided exercises, not from production environments.** Where something was not possible in my tenant (for example Azure resource roles in PIM without a subscription), it is written down as a limitation. I only describe what actually worked. What I did not test is listed under Limitations in the scenarios. Honesty is a security control too.
 
 ---
 
-## Repository structure
-```bash
-cloud-security-iam-portfolio/
-├── 00-sandbox/       # my own tenant: exercises and scenarios
-├── 01-az900/         # notes, labs, exam prep
-├── 02-sc900/         # notes, exam prep
-├── 03-az104/         # notes, 27 labs, exam prep
-└── 04-sc300/         # notes, labs, exam prep
-```
+## How much of this is my own work
+| Type | What it is | Examples |
+|------|------------|----------|
+| Guided labs | Step-by-step labs from the Microsoft Learn modules | [AZ-900: 5 labs](/01-az900/labs/), [AZ-104: 27 labs](/03-az104/labs/), [SC-300 labs](/04-sc300/labs/) |
+| Own exercises | Numbered exercises based on Microsoft Learn modules and topics from practice exams, with assignments drafted with AI. I carry them out myself in my own test tenant | [Oceanic Airlines sandbox](/00-sandbox/01-oceanic-airlines/) |
+| Practical scenarios | Realistic work situations that I work out from start to finish, with results and limitations | [S01 PIM](/00-sandbox/02-scenarios/s01-no-standing-global-administrators.md), [S02 Conditional Access](/00-sandbox/02-scenarios/s02-conditional-access-baseline.md) |
 
 ---
 
@@ -118,12 +90,3 @@ cloud-security-iam-portfolio/
 
 ## How I use AI
 I use an AI assistant (Claude) as a study and work tool: to draft realistic scenario assignments, to quiz me on practice questions and to check my write-ups for mistakes. I carry out every exercise myself in my own test tenant, and I only write down what actually worked.
-
----
-
-## Status
-Microsoft certified: AZ-900, SC-900, AZ-104 and SC-300.
-
-Completed practical scenarios: S01 and S02 (2 of 11 planned).
-
-Next: more practical scenarios in my test tenant, and learning SailPoint Identity Security. This repository is updated regularly.
