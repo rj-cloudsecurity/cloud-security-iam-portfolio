@@ -46,7 +46,9 @@ All of this was done in my own test tenant, a fictional company called Oceanic A
 
 ---
 
-## How much of this is my own work
+## Guided labs, own exercises and scenarios
+The work in this repository comes in three kinds:
+
 | Type | What it is | Examples |
 |------|------------|----------|
 | Guided labs | Step-by-step labs from the Microsoft Learn modules | [AZ-900: 5 labs](/01-az900/labs/), [AZ-104: 27 labs](/03-az104/labs/), [SC-300 labs](/04-sc300/labs/) |
