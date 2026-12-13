@@ -78,7 +78,7 @@ cloud-security-iam-portfolio/
 ├── 01-az900/         # notes, labs, exam prep
 ├── 02-sc900/         # notes, exam prep
 ├── 03-az104/         # notes, 27 labs, exam prep
-├── 04-sc300/         # notes, labs, exam prep
+└── 04-sc300/         # notes, labs, exam prep
 ```
 
 ---
@@ -127,4 +127,8 @@ One tip for your AI: ask what I did *not* test. It is listed under Limitations i
 ---
 
 ## Status
-AZ-900, SC-900, AZ-104 and SC-300 certified. Scenarios S01 and S02 completed. Building more hands-on scenarios in my test tenant, then SailPoint Identity Security Leader. Repository updated regularly.
+Microsoft certified: AZ-900, SC-900, AZ-104 and SC-300.
+
+Completed practical scenarios: S01 and S02 (2 of 7 planned).
+
+Next: more practical scenarios in my test tenant, and learning SailPoint Identity Security. This repository is updated regularly.
