@@ -10,7 +10,7 @@ Now: working through practical scenarios in my own test tenant and expanding thi
 
 ## Start here
 - [Sandbox](/00-sandbox/README.md): what I built and tested myself in my own Microsoft Entra ID tenant
-- [Scenarios](/00-sandbox/02-scenarios/): realistic IAM work situations that I work through from start to finish. First completed: [S01 No standing Global Administrators (PIM)](/00-sandbox/02-scenarios/s01-no-standing-global-administrators.md) and [S02 Conditional Access baseline](/00-sandbox/02-scenarios/s02-conditional-access-baseline.md). Five more are planned, for example a joiner-mover-leaver process.
+- [Scenarios](/00-sandbox/02-scenarios/): realistic IAM and Microsoft administration work situations that I work through from start to finish. First completed: [S01 No standing Global Administrators (PIM)](/00-sandbox/02-scenarios/s01-no-standing-global-administrators.md) and [S02 Conditional Access baseline](/00-sandbox/02-scenarios/s02-conditional-access-baseline.md). Nine more are planned, for example a joiner-mover-leaver process and a Windows domain connected to Entra ID.
 - [SC-300 Hands-on Review](/04-sc300/exam-prep/sc300-hands-on-review.md): where each setting lives in the portal, and what I tried myself
 
 ---
@@ -88,7 +88,7 @@ cloud-security-iam-portfolio/
 ### 00 — Sandbox
 - [Sandbox explanation](/00-sandbox/README.md)
 - [Oceanic Airlines](/00-sandbox/01-oceanic-airlines/): numbered exercises in my test tenant, from Microsoft Learn and practice questions
-- [Scenarios](/00-sandbox/02-scenarios/): realistic work situations for an IAM role (2 of 7 completed)
+- [Scenarios](/00-sandbox/02-scenarios/): realistic work situations for an IAM or Microsoft administration role (2 of 11 completed)
 
 ### 01 — AZ-900: Azure Fundamentals
 - [Learn Notes](/01-az900/notes/az900-learn-notes.md)
@@ -124,6 +124,6 @@ I use an AI assistant (Claude) as a study and work tool: to draft realistic scen
 ## Status
 Microsoft certified: AZ-900, SC-900, AZ-104 and SC-300.
 
-Completed practical scenarios: S01 and S02 (2 of 7 planned).
+Completed practical scenarios: S01 and S02 (2 of 11 planned).
 
 Next: more practical scenarios in my test tenant, and learning SailPoint Identity Security. This repository is updated regularly.
