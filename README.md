@@ -15,6 +15,33 @@ Now: working through practical scenarios in my own test tenant and expanding thi
 
 ---
 
+## What I can demonstrate
+Through labs and scenarios in my own test tenant I have hands-on experience with:
+
+- Creating and managing users, groups, licences and access, including dynamic groups and administrative units
+- Privileged access with PIM: eligible roles, activation with MFA and approval, access reviews ([S01](/00-sandbox/02-scenarios/s01-no-standing-global-administrators.md))
+- Designing, rolling out and testing Conditional Access policies with report-only mode, the What If tool and sign-in logs ([S02](/00-sandbox/02-scenarios/s02-conditional-access-baseline.md))
+- Finding out why a policy does or does not apply, for example an eligible versus an active role assignment
+- Registering and securing applications: app registrations, SSO, Graph permissions
+- Managing Azure resources such as virtual machines, storage, networking and backup, in guided labs
+- Using Azure CLI and PowerShell for basic administrative tasks, in guided labs
+- Documenting changes, test results, limitations and lessons learned
+
+My experience comes from my own lab environment and guided exercises, not from production environments.
+
+---
+
+## Guided labs, own exercises and scenarios
+So it is clear how much of this I worked out myself:
+
+| Type | What it is | Examples |
+|------|------------|----------|
+| Guided labs | Step-by-step labs from the Microsoft Learn modules | [AZ-900: 5 labs](/01-az900/labs/), [AZ-104: 27 labs](/03-az104/labs/), [SC-300 labs](/04-sc300/labs/) |
+| Own exercises | Numbered exercises based on Microsoft Learn modules and topics from practice exams, with assignments drafted with AI. I carry them out myself in my own test tenant | [Oceanic Airlines sandbox](/00-sandbox/01-oceanic-airlines/) |
+| Practical scenarios | Realistic work situations that I work out from start to finish, with results and limitations | [S01 PIM](/00-sandbox/02-scenarios/s01-no-standing-global-administrators.md), [S02 Conditional Access](/00-sandbox/02-scenarios/s02-conditional-access-baseline.md) |
+
+---
+
 ## Certifications
 | # | Certification | Status | Date |
 |---|--------------|--------|------|
