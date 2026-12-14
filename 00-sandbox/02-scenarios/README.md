@@ -44,14 +44,14 @@ This is separate from the [SC-300 exercises](https://github.com/rj-cloudsecurity
 |---|------|----------|------|--------|
 | S01 | IAM | [No standing Global Administrators (PIM)](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s01-no-standing-global-administrators.md) | Audit | ✅ Done |
 | S02 | IAM | [Conditional Access baseline](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s02-conditional-access-baseline.md) | Request | ✅ Done |
-| S03 | IAM | Finding inactive users with a script | Automation | Planned |
-| S04 | IAM | Joiner, mover, leaver | Automation | Planned |
-| S05 | IAM | Contractors: temporary access | Request | Planned |
-| S06 | IAM | Managing guests | Request | Planned |
-| S07 | IAM | PIM for Groups | Request | Planned |
-| S08 | SYS | New office: set up a Windows domain (AD DS, DNS, OUs, Group Policy, join a client) | Request | Planned |
-| S09 | SYS | Connect the domain to Entra ID with Cloud Sync (hybrid identity) | Request | Planned |
-| S10 | SYS | Incident: DNS problem and a deleted user (troubleshoot and restore) | Incident | Planned |
-| S11 | SYS | Monitoring and a change record (Event Viewer, one documented change) | Request | Planned |
+| S03 | IAM | [Finding inactive users with a script](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s03-finding-inactive-users-with-a-script.md) | Automation | Planned |
+| S04 | IAM | [Joiner, mover, leaver](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s04-joiner-mover-leaver.md) | Automation | Planned |
+| S05 | IAM | [Contractors: temporary access](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s05-contractors-temporary-access.md) | Request | Planned |
+| S06 | IAM | [Managing guests](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s06-managing-guests.md) | Request | Planned |
+| S07 | IAM | [PIM for Groups](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s07-pim-for-groups.md) | Request | Planned |
+| S08 | SYS | [New office: set up a Windows domain (AD DS, DNS, OUs, Group Policy, join a client)](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s08-new-office-windows-domain.md) | Request | Planned |
+| S09 | SYS | [Connect the domain to Entra ID with Cloud Sync (hybrid identity)](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s09-connect-domain-to-entra-id-cloud-sync.md) | Request | Planned |
+| S10 | SYS | [Incident: DNS problem and a deleted user (troubleshoot and restore)](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s10-dns-incident-and-deleted-user.md) | Incident | Planned |
+| S11 | SYS | [Monitoring and a change record (Event Viewer, one documented change)](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s11-monitoring-and-change-record.md) | Request | Planned |
 
 The list grows: new scenarios are added as I complete or receive them.
