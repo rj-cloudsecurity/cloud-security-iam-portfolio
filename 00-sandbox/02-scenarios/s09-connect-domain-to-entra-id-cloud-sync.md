@@ -1,57 +1,62 @@
-# Scenarios
+# S09 — Connect the domain to Entra ID with Cloud Sync
 
-Preparation for work and job applications. A scenario is a realistic work situation, as you meet it in an IAM or Microsoft administration role: a request from a department, an incident, an audit or something that needs to be automated.
+- **Area:** SYS
+- **Type:** Request
+- **Status:** Planned
+- **Environment:** the lab domain from S08, connected to the Oceanic Airlines test tenant
 
-This is separate from the [SC-300 exercises](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/01-oceanic-airlines). There I try things out; here I work through a situation from start to finish.
+---
 
-## How it works
+## Situation
+The new office from S08 has its own domain, but the company uses Microsoft 365 and Entra ID for email and applications. Employees now have two accounts with two passwords, and IT creates every user twice. The IT manager wants users to be created once, in the domain, and to appear in Entra ID automatically.
 
-- The assignment is drafted with the help of AI, as a situation that matches what happens in a real workplace
-- Each scenario stands on its own and is carried out in my existing test tenant, which is already in use. If a scenario needs something that is not there yet (for example administrators with certain roles), I prepare the tenant first and note that in the scenario under Preparation
-- The SYS scenarios (S08 to S11) are carried out in virtual machines on my own computer, with a small Windows domain that I connect to the same test tenant where needed
-- I carry it out myself in Microsoft Entra ID and, for the SYS scenarios, on Windows Server, and write scripts where needed
-- I record what I did, what the result was and what I would do differently next time
-- What is not possible in my setup, I describe as a limitation
+You are asked to connect the domain to the tenant, for a few test users first, and to describe what happens with the identities.
 
-## Structure of a scenario
+## Assignment
+Connect the lab domain to Microsoft Entra ID with Microsoft Entra Cloud Sync, synchronise a limited set of users, and document how accounts and sign-in names end up in the tenant.
 
-- **Situation:** what is going on and who is asking
-- **Assignment:** what needs to happen and which requirements it must meet
-- **Preparation:** what I set up to create the starting situation
-- **Approach:** what I chose and why
-- **Result:** what was built and what happened, described per requirement, with log entries or script output where useful
-- **Limitations:** what I could not test or confirm
-- **Retrospective:** what went well, what did not, what I would do differently
+**Requirements**
+1. **Design choice.** Decide which sync method to use (Cloud Sync, or Entra Connect Sync) and explain the choice for this lab. Check the current prerequisites before you start.
+2. **Domain names.** Check whether the tenant has a verified custom domain. Describe what happens to the sign-in name (UPN) of users from a non-routable domain and what you decide to do about it.
+3. **Cloud account.** Create a cloud-only account with the Hybrid Identity Administrator role for the configuration, so that you cannot lock yourself out.
+4. **Agent.** Install the provisioning agent on a supported, domain-joined server, and verify that it is active in the admin center.
+5. **Scope.** Create the configuration so that only one OU with test users is synchronised, not the whole domain.
+6. **Test.** Create, change and disable a user in the domain, and show how each change arrives in Entra ID and how long it takes.
+7. **Source of authority.** Show what happens when you try to change a synchronised attribute in the cloud, and explain why.
+8. **Document.** Describe the design, the risks (the agent server is a sensitive server) and how to remove the configuration again.
 
-## Areas and types
+**Out of scope:** Password hash synchronisation settings beyond the defaults, writeback, group provisioning, a second agent for high availability, Seamless SSO.
 
-**Area** is the subject of the scenario:
+**Deliverable:** a short note for the IT manager with the design, the sync scope, the result of the tests and the risks, and the decision on domain names.
 
-- **IAM:** Identity & Access Management
-- **SYS:** Windows systems and hybrid identity
-- **AZ:** Azure administration (added when the first scenario exists)
+## Questions to answer in the write-up
+- What is the difference between Cloud Sync and Entra Connect Sync, and why would you choose one over the other?
+- What happens to a user whose domain name cannot be verified in the tenant?
+- Why is the server with the agent a sensitive server?
+- Where is the source of authority for a synchronised user, and what does that mean for who can change what?
+- What happens in Entra ID when a user is disabled or deleted in the domain?
+- What would you check before synchronising a whole production domain?
 
-**Type** is the kind of situation:
+## Prerequisites
+- The finished domain and client from S08
+- A cloud-only account with at least the Hybrid Identity Administrator role (Microsoft documentation, 'Prerequisites for Microsoft Entra Cloud Sync')
+- A domain-joined server for the agent: Windows Server 2022, 2019 or 2016, with at least 4 GB of memory and .NET Framework 4.7.1 or later. Installation on Server Core is not supported. Windows Server 2025 is not supported without a specific update, so I use Windows Server 2022 (same documentation)
+- Check the licence needs of Cloud Sync in the current documentation before starting
+- Optionally a verified custom domain in the tenant; if there is none, the non-routable domain effect has to be documented
 
-- **Request:** a department asks for something, for example access for contractors
-- **Incident:** something goes wrong, for example an account that is being misused
-- **Audit:** proving that something is correct, for example who has administrator rights
-- **Automation:** a recurring task with a script or workflow
+## Preparation
+I carry out this scenario with the domain from S08 and my existing test tenant. I use a dedicated test OU and test users so that the other users of the tenant are not affected. I take a snapshot of the domain controller before installing the agent.
 
-## Overview
+---
 
-| # | Area | Scenario | Type | Status |
-|---|------|----------|------|--------|
-| S01 | IAM | [No standing Global Administrators (PIM)](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s01-no-standing-global-administrators.md) | Audit | ✅ Done |
-| S02 | IAM | [Conditional Access baseline](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s02-conditional-access-baseline.md) | Request | ✅ Done |
-| S03 | IAM | [Finding inactive users with a script](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s03-finding-inactive-users-with-a-script.md) | Automation | Planned |
-| S04 | IAM | [Joiner, mover, leaver](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s04-joiner-mover-leaver.md) | Automation | Planned |
-| S05 | IAM | [Contractors: temporary access](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s05-contractors-temporary-access.md) | Request | Planned |
-| S06 | IAM | [Managing guests](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s06-managing-guests.md) | Request | Planned |
-| S07 | IAM | [PIM for Groups](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s07-pim-for-groups.md) | Request | Planned |
-| S08 | SYS | [New office: set up a Windows domain (AD DS, DNS, OUs, Group Policy, join a client)](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s08-new-office-windows-domain.md) | Request | Planned |
-| S09 | SYS | [Connect the domain to Entra ID with Cloud Sync (hybrid identity)](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s09-connect-domain-to-entra-id-cloud-sync.md) | Request | Planned |
-| S10 | SYS | [Incident: DNS problem and a deleted user (troubleshoot and restore)](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s10-dns-incident-and-deleted-user.md) | Incident | Planned |
-| S11 | SYS | [Monitoring and a change record (Event Viewer, one documented change)](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s11-monitoring-and-change-record.md) | Request | Planned |
+## Approach
+*To be written after carrying out the scenario.*
 
-The list grows: new scenarios are added as I complete or receive them.
+## Result
+*To be written after carrying out the scenario. Describe per requirement what was built and what the test showed, with log or script output where useful (without real names or identifiers).*
+
+## Limitations
+*To be written after carrying out the scenario.*
+
+## Retrospective
+*To be written after carrying out the scenario: what went well, what did not, what I would do differently.*
