@@ -54,4 +54,4 @@ This is separate from the [SC-300 exercises](https://github.com/rj-cloudsecurity
 | S10 | SYS | [Incident: DNS problem and a deleted user (troubleshoot and restore)](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s10-dns-incident-and-deleted-user.md) | Incident | Planned |
 | S11 | SYS | [Monitoring and a change record (Event Viewer, one documented change)](https://github.com/rj-cloudsecurity/cloud-security-iam-portfolio/blob/main/00-sandbox/02-scenarios/s11-monitoring-and-change-record.md) | Request | Planned |
 
-The list grows: new scenarios are added as I complete or receive them.
+The list grows: new scenarios are added as I complete them.
